@@ -1,3 +1,10 @@
+Screenshots / Demos
+Show what the dashboard looks like.
+Example:- ![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Screenshot_GoogleADS-analytics-dashboard.png)
+![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Campaign.png)
+![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Keywords.png)
+![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Breakdown.png)
+
 # GoogleADS-analytics-dashboard
 A Google Ads Analytics Dashboard built in Power BI to track campaign performance, ad spend, clicks, conversions, and ROI.
 
@@ -134,11 +141,3 @@ Data-driven budget allocation
 
 Improved ROI tracking
 
-
-
-Screenshots / Demos
-Show what the dashboard looks like.
-Example:- ![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Screenshot_GoogleADS-analytics-dashboard.png)
-![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Campaign.png)
-![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Keywords.png)
-![Alt text](https://github.com/DivTamrakar/GoogleADS-analytics-dashboard/blob/main/Breakdown.png)
